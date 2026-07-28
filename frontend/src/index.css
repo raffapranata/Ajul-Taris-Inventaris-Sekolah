@@ -1,0 +1,123 @@
+/* Import template styles */
+@import "./assets/css/main.css";
+
+/* Overwrite root and body to support full screen layouts */
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  text-align: left;
+  border-inline: none;
+  min-height: 100vh;
+  display: block;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Overwrite color-mix fallback for overlays to ensure they are always dark and readable */
+.hero::before {
+  background: rgba(0, 0, 0, 0.75) !important;
+}
+
+.call-to-action::before {
+  background: rgba(0, 0, 0, 0.75) !important;
+}
+
+
+/* Custom styles for Admin & Dashboard views */
+.admin-sidebar {
+  min-height: 100vh;
+  background-color: #111;
+  color: #fff;
+  transition: all 0.3s;
+}
+
+.admin-sidebar .nav-link {
+  color: #aaa;
+  border-radius: 4px;
+  margin-bottom: 5px;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.admin-sidebar .nav-link:hover, 
+.admin-sidebar .nav-link.active {
+  color: #fff;
+  background-color: #03c4eb;
+}
+
+.admin-main-content {
+  background-color: #f4f6f9;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.card-stat {
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  transition: transform 0.3s;
+}
+
+.card-stat:hover {
+  transform: translateY(-5px);
+}
+
+/* Table styles */
+.table-responsive {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.badge-baik {
+  background-color: #198754;
+  color: white;
+}
+
+.badge-rusak-ringan {
+  background-color: #ffc107;
+  color: black;
+}
+
+.badge-rusak-berat {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* Fix Typed Cursor spacing */
+.typed-cursor {
+  opacity: 1;
+  color: #03c4eb;
+}
+
+/* Custom placeholder color for inputs on the login page */
+.login-page .login-input::placeholder {
+  color: #b0b0b0 !important;
+  opacity: 1; /* Firefox */
+}
+
+/* Custom Logout Button Hover Style */
+.btn-logout-sidebar {
+  color: #ff4d4d !important;
+  background-color: transparent;
+  border: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-logout-sidebar:hover {
+  background-color: #dc3545 !important;
+  color: #ffffff !important;
+}
+
+.btn-logout-sidebar:hover i,
+.btn-logout-sidebar:hover span {
+  color: #ffffff !important;
+}
